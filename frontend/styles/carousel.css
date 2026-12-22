@@ -1,0 +1,34 @@
+.slides,
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.slides {
+  position: absolute;
+  right: 32px;
+  bottom: 30px;
+}
+.slides .icon {
+  background: #13121365;
+  backdrop-filter: blur(8px);
+  width: 43px;
+  height: 43px;
+}
+.slides svg {
+  width: 20px;
+}
+.dots {
+  gap: 6px;
+  margin-right: 10px;
+}
+.dots button {
+  width: 8px;
+  height: 8px;
+  border-radius: 6px;
+  background: #ffffff70;
+}
+.dots [aria-pressed='true'] {
+  width: 26px;
+  background: var(--orange);
+}

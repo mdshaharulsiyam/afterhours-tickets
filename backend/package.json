@@ -1,0 +1,30 @@
+{
+  "name": "@afterhours/api",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./app.js",
+    "./destination": "./auth/destination.js",
+    "./options": "./events/options.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node db/setup.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "google-auth-library": "^11.4.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "stripe": "^23.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^12.1.0"
+  }
+}

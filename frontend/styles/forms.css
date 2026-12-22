@@ -1,0 +1,64 @@
+.access {
+  max-width: 440px;
+  margin: 5vh auto;
+  padding: clamp(22px, 4vw, 38px);
+  text-align: center;
+}
+.access h1 {
+  font-size: 36px;
+  margin: 10px 0 30px;
+}
+.access p {
+  font-size: 14px;
+  margin-top: 16px;
+}
+.access a,
+.back {
+  color: var(--orange);
+}
+.google-login {
+  display: flex;
+  width: fit-content;
+  margin: 0 auto;
+  border-radius: 24px;
+}
+.google-login:hover,
+.google-login:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+.fields,
+.detail aside {
+  display: grid;
+  gap: 18px;
+  text-align: left;
+}
+.fields {
+  margin-bottom: 22px;
+}
+.fields label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.fields input,
+.fields select,
+.fields textarea,
+.row select {
+  display: block;
+  width: 100%;
+  border: 1px solid #38383d;
+  background: #101012;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 6px;
+  font-weight: 400;
+}
+.fields textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+.fields .primary,
+.detail .primary {
+  width: 100%;
+  min-height: 48px;
+}

@@ -1,0 +1,84 @@
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+.card {
+  position: relative;
+  overflow: hidden;
+  transition: 0.2s;
+  border-radius: 16px;
+}
+.card:hover {
+  border-color: #ffffff40;
+}
+.cover {
+  overflow: hidden;
+  aspect-ratio: 1.54;
+  background: #25252a;
+}
+.cover img,
+.detail img,
+.ticket img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s;
+}
+.card:hover img {
+  transform: scale(1.04);
+}
+.save,
+.date {
+  position: absolute;
+  top: 14px;
+  background: #111114c9;
+  backdrop-filter: blur(12px);
+}
+.date {
+  left: 14px;
+  font-size: 20px;
+  line-height: 1.05;
+  font-weight: 800;
+  text-align: center;
+  border-radius: 10px;
+  padding: 8px 10px;
+  color: white;
+}
+.date span {
+  display: block;
+  font-size: 12px;
+  color: #ff865e;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+.save {
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #ffffff21;
+}
+.save[aria-pressed='true'] svg {
+  fill: var(--orange);
+  color: var(--orange);
+}
+.caption {
+  padding: 17px 18px 20px;
+  color: white;
+}
+.category {
+  font-size: 12px;
+}
+.caption h3 {
+  margin: 9px 0 13px;
+}
+.caption p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 5px;
+}
+.caption svg {
+  height: 15px;
+  width: 15px;
+}

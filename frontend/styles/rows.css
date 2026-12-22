@@ -1,0 +1,38 @@
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.actions button {
+  white-space: nowrap;
+}
+.row {
+  padding: 16px;
+}
+.row img {
+  width: 92px;
+  height: 76px;
+}
+.row select {
+  width: auto;
+  margin: 0;
+}
+.row .outline,
+.ticket .primary {
+  min-height: 38px;
+  padding: 0 15px;
+}
+.editor {
+  grid-template-columns: 1fr 1fr;
+}
+.editor .wide {
+  grid-column: 1/-1;
+}
+.row > div,
+.editor > * {
+  min-width: 0;
+}

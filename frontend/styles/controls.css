@@ -1,0 +1,70 @@
+button,
+.primary,
+.outline,
+.brand,
+.icon,
+.account,
+.line,
+.top,
+nav,
+.meta,
+.cta,
+.pager,
+.feedback {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+button,
+.primary,
+.outline,
+.icon,
+.pager,
+.feedback {
+  justify-content: center;
+}
+button,
+.primary,
+.outline,
+nav,
+.account {
+  font-weight: 650;
+  font-size: 14px;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+button:hover:not(:disabled),
+a:hover {
+  color: var(--orange);
+}
+.primary,
+.outline {
+  padding: 0 20px;
+  min-height: 44px;
+  border-radius: 10px;
+  width: fit-content;
+}
+.primary {
+  background: var(--orange);
+  color: #130c08;
+  font-weight: 750;
+}
+.primary:hover:not(:disabled) {
+  background: #ff835b;
+  color: #000;
+}
+.outline,
+.icon {
+  border: 1px solid #ffffff38;
+}
+.icon {
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+}
+.line,
+.top {
+  justify-content: space-between;
+}

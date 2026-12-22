@@ -1,0 +1,41 @@
+.panel,
+.card {
+  border: 1px solid #ffffff14;
+  background: var(--surface);
+  border-radius: 18px;
+}
+.panel {
+  padding: 24px;
+}
+.muted,
+.feedback,
+.empty {
+  color: var(--muted);
+}
+.error {
+  color: #ff947f;
+}
+.empty,
+.feedback {
+  padding: 52px 10px;
+  text-align: center;
+  margin: 24px 0;
+}
+.empty button {
+  display: inline;
+}
+.spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.pager {
+  margin-top: 30px;
+  gap: 20px;
+}
+svg {
+  flex-shrink: 0;
+}

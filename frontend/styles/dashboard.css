@@ -1,0 +1,57 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 22px 0 32px;
+}
+.stats strong {
+  display: block;
+  font-size: clamp(24px, 3vw, 36px);
+  letter-spacing: -0.04em;
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+}
+.stats .panel:first-child {
+  background: #2b1b17;
+  border-color: #4e2b20;
+  color: var(--orange);
+}
+.ticket,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 14px 0;
+}
+.ticket img,
+.row img {
+  width: 160px;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.ticket h3,
+.row h3 {
+  margin: 5px 0;
+}
+.ticket p,
+.row p {
+  font-size: 14px;
+  margin-top: 4px;
+}
+.status {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 800;
+}
+.pending {
+  color: #ffae65;
+}
+.paid,
+.completed {
+  color: #6bdfab;
+}
+.cancelled {
+  color: var(--muted);
+}

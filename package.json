@@ -1,0 +1,13 @@
+{
+  "name": "afterhours-tickets",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev": "npm run dev -w frontend",
+    "api": "npm start -w backend",
+    "build": "npm run build -w frontend",
+    "start": "npm start -w frontend",
+    "setup": "npm run setup -w backend",
+    "test": "npm test -w backend"
+  }
+}

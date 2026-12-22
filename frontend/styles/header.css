@@ -1,0 +1,43 @@
+header {
+  border-bottom: 1px solid #ffffff14;
+}
+.top {
+  height: 76px;
+  position: relative;
+}
+.brand {
+  font-weight: 850;
+  letter-spacing: -1.45px;
+  font-size: 26px;
+  gap: 8px;
+}
+.brand svg,
+.active,
+.category,
+.empty a,
+.empty button {
+  color: var(--orange);
+}
+nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  gap: 35px;
+  color: #c1c1c6;
+  white-space: nowrap;
+}
+.account {
+  gap: 24px;
+}
+.account span {
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.account .primary {
+  min-height: 40px;
+  border-radius: 24px;
+}
+.menu {
+  display: none;
+}

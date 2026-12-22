@@ -1,0 +1,88 @@
+#events {
+  padding-top: 42px;
+}
+.toolbar,
+.tools,
+.search,
+.sort,
+.chips {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.toolbar {
+  justify-content: space-between;
+}
+.search,
+.sort,
+.chips button {
+  border: 1px solid var(--border);
+  background: #17171a;
+  border-radius: 24px;
+  font-size: 14px;
+}
+.search,
+.sort {
+  height: 42px;
+  padding: 0 16px;
+  color: var(--muted);
+  gap: 10px;
+}
+.search input {
+  width: 190px;
+  color: white;
+}
+.search input:focus,
+.sort select:focus {
+  outline: none;
+}
+.search:focus-within,
+.sort:focus-within {
+  border-color: var(--orange);
+}
+.sort {
+  position: relative;
+  color: #ebebeb;
+  gap: 8px;
+}
+.sort svg {
+  pointer-events: none;
+  position: absolute;
+  left: 15px;
+}
+.sort svg:last-child {
+  left: auto;
+  right: 13px;
+}
+.sort select {
+  appearance: none;
+  cursor: pointer;
+  padding: 0 35px 0 39px;
+  margin: 0 -16px;
+  height: 100%;
+  field-sizing: content;
+  background: transparent;
+  border-radius: 24px;
+}
+option {
+  background: var(--surface);
+}
+.chips {
+  margin: 22px 0 24px;
+  gap: 10px;
+  overflow: auto;
+  scrollbar-width: none;
+}
+.chips button {
+  padding: 9px 17px;
+  flex: none;
+  color: #ceced3;
+  gap: 8px;
+  font-weight: 550;
+}
+.chips button[aria-pressed='true'] {
+  color: #120b07;
+  background: var(--orange);
+  border-color: var(--orange);
+  font-weight: 700;
+}

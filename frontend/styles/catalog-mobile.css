@@ -1,0 +1,50 @@
+@media (max-width: 570px) {
+  .hero {
+    border-radius: 18px;
+    min-height: 365px;
+  }
+  .hero h1 {
+    font-size: clamp(43px, 12vw, 66px);
+    margin: 14px 0;
+  }
+  .feature {
+    padding: 38px 20px 88px;
+  }
+  .hero:after {
+    background: linear-gradient(90deg, #0a0606c9, transparent), linear-gradient(0deg, #070607c4, transparent);
+  }
+  .cta {
+    margin-top: 24px;
+    gap: 14px;
+    font-size: 14px;
+  }
+  .cta .primary {
+    min-height: 44px;
+    font-size: 14px;
+    padding: 0 18px;
+  }
+  .slides {
+    left: 20px;
+    bottom: 18px;
+  }
+  .slides .icon {
+    width: 35px;
+    height: 35px;
+  }
+  .dots {
+    margin-right: auto;
+  }
+  .chips {
+    margin: 16px 0 20px;
+  }
+  .chips button {
+    font-size: 13px;
+    padding: 8px 13px;
+  }
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cover {
+    aspect-ratio: 1.85;
+  }
+}
